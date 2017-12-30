@@ -10,3 +10,7 @@ The best solution is to either (1) attempt to fix the translations by minifying 
 **A:** Is the name of the translation file the same as the plug-in assembly that you are attempting to translate?
 **Do you use an original plug-in, or an already-translated DLL?** 
 IMGUI Translation Loader only works with original, untranslated assemblies.
+
+## Q: None of my questions were answered!
+
+**A:** That's not a question, you doughnut! But if you do have a question, feel free to create an [issue](Contributing#issues)!
