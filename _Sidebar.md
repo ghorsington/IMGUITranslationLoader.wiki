@@ -3,12 +3,11 @@
 * [Configuration](Configuration)
 
 **Translations**
-* [YAT usage](Translations)
-* [Translatable resources](Translatable-resources)
+* Basic usage
 
 **Advanced features**
 * [Resource dumping](Resource-dumping)
 
 **Help**
-* [Troubleshooting](Troubleshooting)
+* [FAQ](FAQ)
 * [Contributing](Contributing)
