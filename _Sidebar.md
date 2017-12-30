@@ -3,7 +3,7 @@
 * [Configuration](Configuration)
 
 **Translations**
-* Basic usage
+* [Basic usage](Basic-usage)
 
 **Advanced features**
 * [Resource dumping](Resource-dumping)
