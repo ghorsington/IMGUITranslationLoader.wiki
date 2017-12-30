@@ -1,5 +1,11 @@
 Writing translations is very simple. IMGUI Translation Loader provides [resource dumping](Resource-dumping) and [translation reloading](Basic-usage#reloading-translation-files-in-game) to simplify the translation process.
 
+## Example
+
+An example translation file can be seen in the `Examples` folder in this repository.
+Currently the only provided example is for the [CM3D2 MutlipleMaids](https://raw.githubusercontent.com/denikson/IMGUITranslationLoader/master/Examples/cm3d2.multiplemaids.plugin.txt) plug-in.
+
+
 ## Translation files
 
 ### Name
