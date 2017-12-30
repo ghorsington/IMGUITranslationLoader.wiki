@@ -4,9 +4,11 @@
 
 **Translations**
 * [Basic usage](Basic-usage)
+* [Writing translations](Writing-translations)
 
 **Advanced features**
 * [Resource dumping](Resource-dumping)
+
 
 **Help**
 * [FAQ](FAQ)
