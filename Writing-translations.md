@@ -28,7 +28,7 @@ The `<Original>` is the original string, meanwhile `<Translation>` is the transl
 Note the following:
 
 * `<Original>` and `<Translation>` are separated by one (or multiple) TAB character(s).
-* `<Original>` strings must be sanitized as follows: all newlines (`\n`) are removed; start and end are trimmed from any whitespace; all other special characters are escaped.
+* `<Original>` strings must be sanitized as follows: newlines (`\n`) are **not** removed; start and end are **not** trimmed from any whitespace; all other special characters **are escaped**.
 * `<Translation>` can contain special characters, but they must be escaped. For instance, you can use a newline (`\n`), a TAB (`\t`) or a double quote (`\"`).
 * A line with `<Original>` but no `<Translation>` is ignored.
 
