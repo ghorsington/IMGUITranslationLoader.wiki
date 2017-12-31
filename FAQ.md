@@ -1,6 +1,9 @@
 ## Q: Why is translation so slow?
 
-**A:** Translating IMGUI is no easy task: the GUI is being redrawn on every tick, which makes retranslation quite costly.
+**A:** 
+*Short answer*: Try turning [Global Mode](Configuration#globalmode) on. Moreover, remove translations you don't use.
+
+*Long answer*: Translating IMGUI is no easy task: the GUI is being redrawn on every tick, which makes retranslation quite costly.
 Thus plug-in attempts to fix the problem by caching already translated strings and bailing out of the translation as soon as possible. This doesn't always work, which causes lag.
 
 The best solution is to either (1) attempt to fix the translations by minifying and simplifying the translation file or (2) not using this plug-in.
