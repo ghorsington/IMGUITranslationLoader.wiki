@@ -15,11 +15,13 @@ Specifies, whether the strings are reloaded. Can be either `True` or `False`.
 
 ***
 
-### `Verbose`
-**(Default: `False`)**
+### `EnableLogging`
+**(Default: `True`)**
 
-Specifies, whether all plug-in messages should be output to the console. Can be either `True` or `False`.
+Specifies, whether plug-in log messages should be output to the console. Can be either `True` or `False`.
 Use this to verify that IMGUI Translation Loader detects the strings it should translate.
+
+Note that in the normal release IMGUI Translation Loader does not output information about strings that are being translated! To get that information, you must use the DEBUG build of this plug-in.
 
 ***
 
