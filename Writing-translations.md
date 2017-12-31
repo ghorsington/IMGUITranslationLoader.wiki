@@ -12,8 +12,6 @@ Currently the only provided example is for the [CM3D2 MutlipleMaids](https://raw
 
 The name of a translation file must be the same as the **plugin assembly name** that should be translated. For instance, CM3D2.MutlipleMaids.Plugin is to be translated, one must name the translation file `CM3D2.MutlipleMaids.Plugin.txt` (the case of the letters does not matter).
 
-In addition, a file named `global.txt` can be used. The translations that are put there are used for **all** plugins if the plug-in-specific translation file is not found.
-
 ### Syntax
 
 #### Translation
