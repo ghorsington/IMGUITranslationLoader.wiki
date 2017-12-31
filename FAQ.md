@@ -19,7 +19,7 @@ The best solution is to leave the problematic strings untranslated.
 
 ## Q: I use `EnableStringReload`, but some strings are never retranslated.
 
-**A:** This is a known issue (#1) and intentional payoff for better performance. IMGUI Translation Loader does not know how the plug-ins that use IMGUI use the GUI's components: some plug-ins update all components each frame update, while others may cache and reuse some GUI components (like strings). Because of that and concerns for performance, IMGUI Translation Loader does not keep track of any GUI components it encounters, as it cannot possibly determine its life cycle automatically. As a consequence, reloading strings will not always work.
+**A:** This is a known issue ([#1](https://github.com/denikson/IMGUITranslationLoader/issues/1)) and intentional payoff for better performance. IMGUI Translation Loader does not know how the plug-ins that use IMGUI use the GUI's components: some plug-ins update all components each frame update, while others may cache and reuse some GUI components (like strings). Because of that and concerns for performance, IMGUI Translation Loader does not keep track of any GUI components it encounters, as it cannot possibly determine its life cycle automatically. As a consequence, reloading strings will not always work.
 
 More info can be found in the [source code comments](https://github.com/denikson/IMGUITranslationLoader/blob/master/IMGUITranslationLoader.Plugin/IMGUITranslationLoader.cs#L45).
 
