@@ -46,7 +46,7 @@ Sybaris build of YAT contains the following DLLs:
 
 To install, do the following:
 
-1. Put `IMGUITranslationLoader.Hook.dll` to `<CM3D2 root>\Sybaris\Plugins\Managed`
+1. Put `IMGUITranslationLoader.Hook.dll` to `<CM3D2 root>\Sybaris\Plugins\Loader`
 2. Put `IMGUITranslationLoader.Sybaris.Patcher.dll` to `<CM3D2 root>\Sybaris\Loader`
 3. Put `IMGUITranslationLoader.Plugin.dll` to `<CM3D2 root>\Sybaris\Plugins\UnityInjector`
 
