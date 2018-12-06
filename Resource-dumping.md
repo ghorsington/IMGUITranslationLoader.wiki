@@ -2,7 +2,7 @@ IMGUI Translation Loader allows to save untranslated strings so they can be tran
 
 Resource dumping is enabled with [`Dump`](Configuration#dump) configuration option.
 
-When dumping is enabled, the plug-in will save all its dumped strings into `UnityInjector/Config/IMGUITranslationDumps` folder.
+When dumping is enabled, the plug-in will save all its dumped strings into `<game folder>/IMGUITranslationLoader/IMGUITranslationDumps` folder.
 
 > **NOTE:** Dumping will fail if the folder is read-only!
 
