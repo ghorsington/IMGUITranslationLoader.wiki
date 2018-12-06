@@ -2,7 +2,7 @@ IMGUI Translation Loader is configured using INI configuration file provided by 
 
 ## Configuration file location
 
-The configuration file is located in `UnityInjector\Config\IMGUITranslationLoader.ini`. If the file does not exist, run the game once. This will create a default configuration file.
+The configuration file is located in `<game folder>\IMGUITranslationLoader\IMGUITranslationLoader.ini`. If the file does not exist, run the game once. This will create a default configuration file.
 
 ## Available configuration options
 
